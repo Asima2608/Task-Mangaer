@@ -4,7 +4,7 @@ from datetime import datetime, timedelta
 import re
 
 BASE = os.path.dirname(os.path.abspath(__file__))
-DB = os.path.join(BASE, 'task_manager.db')
+DB = os.path.join('/tmp', 'task_manager.db')
 FRONTEND = os.path.join(BASE, 'frontend')
 app = Flask(__name__, static_folder='frontend')
 app.secret_key = os.environ.get('SECRET_KEY', 'task-manager-dev-secret-change-me')
